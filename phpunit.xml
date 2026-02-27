@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<phpunit
+    bootstrap="vendor/autoload.php"
+    colors="true"
+>
+    <!-- Carga autoload de Composer para resolver clases App\ y Tests\ -->
+    <testsuites>
+        <!-- Tests unitarios de reglas de dominio -->
+        <testsuite name="domain">
+            <directory>tests/Domain</directory>
+        </testsuite>
+        <!-- Tests de casos de uso (handlers + mocks) -->
+        <testsuite name="application">
+            <directory>tests/Application</directory>
+        </testsuite>
+        <!-- Tests de flujo combinado (controller + session + render) -->
+        <testsuite name="integration">
+            <directory>tests/Integration</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
